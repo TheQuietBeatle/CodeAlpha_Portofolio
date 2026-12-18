@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { CertificateImages } from './components/CertificateImages';
 import {
   ArrowUpRight,
   Check,
@@ -589,6 +590,9 @@ export default function App() {
                   <p className="font-display text-lg font-bold tracking-tight text-[#111113]">
                     {cert.title}
                   </p>
+                  {cert.images && cert.images.length > 0 && (
+                    <CertificateImages title={cert.title} images={cert.images} />
+                  )}
                 </li>
               ))}
             </ul>

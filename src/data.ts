@@ -78,6 +78,8 @@ export interface SkillGroup {
 export interface CertificationItem {
   title: string;
   issuer: string;
+  /** Optional certificate images in /public/certificates. Missing files are hidden automatically. */
+  images?: string[];
 }
 
 export const PROFILE: ProfileData = {
@@ -172,7 +174,7 @@ export const PROJECTS: ProjectItem[] = [
     title: 'Pieces of Art by Youanna',
     badge: 'Freelance · Live',
     category: 'Full Stack',
-    // [ADD: image: '/screenshots/youanna.png']
+    image: '/screenshots/youanna.png',
     role: 'Freelance Developer',
     problemSolution:
       'An Egyptian jewelry and perfume brand needed an online shop → Built and deployed a live storefront with custom personalization, location pricing and order management.',
@@ -189,7 +191,7 @@ export const PROJECTS: ProjectItem[] = [
     title: 'NurseryLink',
     badge: 'Team of 2 · OGTech',
     category: 'Full Stack',
-    // [ADD: image: '/screenshots/nurserylink.png']
+    image: '/screenshots/nurserylink.png',
     role: 'Full Stack Developer',
     problemSolution:
       'Nurseries needed unified parent, teacher and admin portals with rapid health alerting → Built a multi-portal app with automated email and in-app fever notifications.',
@@ -206,7 +208,7 @@ export const PROJECTS: ProjectItem[] = [
     title: 'Inbox Reply Monitor',
     badge: 'Workflow Automation',
     category: 'AI & Automation',
-    // [ADD: image: '/screenshots/inbox-reply-monitor.png']
+    image: '/screenshots/inbox-reply-monitor.png',
     role: 'Developer',
     problemSolution:
       'Recruiter replies were getting buried under job alerts and newsletters → Built an AI pipeline that watches my inbox and pings me on Telegram the moment an internship reply arrives.',
@@ -222,7 +224,7 @@ export const PROJECTS: ProjectItem[] = [
     title: 'GUC Talent Marketplace (Power-Puff)',
     badge: 'Team of 4',
     category: 'Frontend',
-    // [ADD: image: '/screenshots/guc-talent-marketplace.png']
+    image: '/screenshots/guc-talent-marketplace.png',
     role: 'Frontend Developer',
     problemSolution:
       'Students, employers and instructors needed a single structured recruiting workflow → Built a role-gated SPA with a 6-stage invitation lifecycle and drag-and-drop Kanban board.',
@@ -239,7 +241,7 @@ export const PROJECTS: ProjectItem[] = [
     title: 'Push-Pray: GUC Schedule Manager',
     badge: 'Team of ~10',
     category: 'Full Stack',
-    // [ADD: image: '/screenshots/push-pray.png']
+    image: '/screenshots/push-pray.png',
     role: 'Frontend Developer (55 commits)',
     problemSolution:
       'Academic scheduling and extra-hours requests involved multi-role tracking → Designed and shipped React pages for students, advisors and coordinators from Google Stitch screens.',
@@ -256,7 +258,7 @@ export const PROJECTS: ProjectItem[] = [
     title: 'Smart Home Dashboard',
     badge: 'Touch-first UI',
     category: 'Frontend',
-    // [ADD: image: '/screenshots/smart-home-dashboard.png']
+    image: '/screenshots/smart-home-dashboard.png',
     role: 'Developer',
     problemSolution:
       'Wall-mounted home controls need clear, touch-friendly layouts → Built a 7-inch 1280×800 tablet dashboard with rearrangeable widgets and optional live sync.',
@@ -384,17 +386,29 @@ export const CERTIFICATIONS: CertificationItem[] = [
   {
     title: 'Meta Front-End Developer Professional Certificate',
     issuer: 'Meta',
+    images: ['/certificates/meta-front-end.png'],
   },
   {
     title: 'Microsoft Azure Fundamentals (AZ-900)',
     issuer: 'Microsoft',
+    images: ['/certificates/azure-az900.png'],
   },
   {
     title: 'Scrimba TypeScript, Tailwind CSS and Express.js',
     issuer: 'Scrimba',
+    images: [
+      '/certificates/scrimba-typescript.png',
+      '/certificates/scrimba-tailwind.png',
+      '/certificates/scrimba-express.png',
+    ],
   },
   {
     title: 'Anthropic AI Fluency, Claude 101, Claude Code 101',
     issuer: 'Anthropic',
+    images: [
+      '/certificates/anthropic-ai-fluency.png',
+      '/certificates/anthropic-claude-101.png',
+      '/certificates/anthropic-claude-code-101.png',
+    ],
   },
 ];
