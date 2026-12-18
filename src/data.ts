@@ -46,6 +46,8 @@ export interface ExperienceItem {
   dates: string;
   location?: string;
   note?: string;
+  /** Optional internship certificate image, opened in a new tab. */
+  certificate?: string;
   bullets: string[];
 }
 
@@ -120,6 +122,7 @@ export const EDUCATION: EducationItem = {
 export const EXPERIENCE: ExperienceItem[] = [
   {
     id: 'ogtech',
+    certificate: '/certificates/internships/ogtech.png',
     role: 'Full Stack Engineer Intern',
     company: 'OGTech for ID Systems & IT',
     logo: 'https://www.google.com/s2/favicons?domain=ogtech.com&sz=128',
@@ -144,6 +147,7 @@ export const EXPERIENCE: ExperienceItem[] = [
   },
   {
     id: 'orange',
+    certificate: '/certificates/internships/orange.png',
     role: 'Core Network & Security Operations Intern',
     company: 'Orange Egypt',
     logo: 'https://upload.wikimedia.org/wikipedia/commons/c/c8/Orange_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original',
@@ -386,7 +390,11 @@ export const CERTIFICATIONS: CertificationItem[] = [
   {
     title: 'Meta Front-End Developer Professional Certificate',
     issuer: 'Meta',
-    images: ['/certificates/meta-front-end.png'],
+    images: [
+      '/certificates/meta-intro-front-end.png',
+      '/certificates/meta-programming-javascript.png',
+      '/certificates/meta-react-basics.png',
+    ],
   },
   {
     title: 'Microsoft Azure Fundamentals (AZ-900)',

@@ -346,6 +346,17 @@ export default function App() {
                           {item.role}
                         </h3>
                         <p className="text-sm font-medium text-[#1D4ED8]">{item.company}</p>
+                        {item.certificate && (
+                          <a
+                            href={item.certificate}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="mt-1 inline-flex items-center gap-1 text-xs font-medium text-[#52525B] underline-offset-4 transition-colors duration-150 hover:text-[#1D4ED8] hover:underline"
+                          >
+                            View internship certificate
+                            <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+                          </a>
+                        )}
                       </div>
                     </div>
 
@@ -584,7 +595,7 @@ export default function App() {
               {CERTIFICATIONS.map((cert) => (
                 <li
                   key={cert.title}
-                  className="flex flex-col justify-between gap-2 rounded-xl border border-[#E4E4E7] bg-white p-6"
+                  className="flex flex-col justify-start gap-2 rounded-xl border border-[#E4E4E7] bg-white p-6"
                 >
                   <p className="text-xs font-medium text-[#1D4ED8]">{cert.issuer}</p>
                   <p className="font-display text-lg font-bold tracking-tight text-[#111113]">
